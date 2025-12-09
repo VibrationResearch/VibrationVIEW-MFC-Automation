@@ -1,0 +1,523 @@
+// Created by Microsoft (R) C/C++ Compiler Version 12.00.8168.0 (1417cae1).
+//
+// VibrationVIEW.tlh
+//
+// C++ source equivalent of Win32 type library VibrationVIEW.tlb
+// compiler-generated file created 11/25/09 at 14:31:54 - DO NOT EDIT!
+
+#pragma once
+#pragma pack(push, 8)
+
+#include <comdef.h>
+
+namespace VibrationVIEWLib {
+
+//
+// Forward references and typedefs
+//
+
+struct /* coclass */ VibrationVIEW;
+struct __declspec(uuid("b9b60fa0-0a6e-4751-97f1-47f6e2443777"))
+/* dual interface */ IVibrationVIEW;
+typedef enum __MIDL___MIDL_itf_VibrationVIEW_0000_0001 vvVector;
+struct __declspec(uuid("b9b60f98-0a6e-4751-97f1-47f6e2443777"))
+/* interface */ IVibrationVIEWControl;
+struct __declspec(uuid("b9b60f99-0a6e-4751-97f1-47f6e2443777"))
+/* interface */ IVibrationViewData;
+
+//
+// Smart pointer typedef declarations
+//
+
+_COM_SMARTPTR_TYPEDEF(IVibrationVIEW, __uuidof(IVibrationVIEW));
+_COM_SMARTPTR_TYPEDEF(IVibrationVIEWControl, __uuidof(IVibrationVIEWControl));
+_COM_SMARTPTR_TYPEDEF(IVibrationViewData, __uuidof(IVibrationViewData));
+
+//
+// Type library items
+//
+
+struct __declspec(uuid("10c5da8d-4909-4bff-ad10-2799114907ea"))
+VibrationVIEW;
+    // [ default ] interface IVibrationVIEW
+    // interface IVibrationVIEWControl
+    // interface IVibrationViewData
+
+struct __declspec(uuid("b9b60fa0-0a6e-4751-97f1-47f6e2443777"))
+IVibrationVIEW : IDispatch
+{
+    //
+    // Property data
+    //
+
+    __declspec(property(get=GetDemandMultipler,put=PutDemandMultipler))
+    float DemandMultipler;
+    __declspec(property(get=GetSweepMultiplier,put=PutSweepMultiplier))
+    float SweepMultiplier;
+    __declspec(property(get=GetRunning))
+    long Running;
+    __declspec(property(get=GetStarting))
+    long Starting;
+    __declspec(property(get=GetChangingLevel))
+    long ChangingLevel;
+    __declspec(property(get=GetTestType))
+    long TestType;
+    __declspec(property(get=GetHoldLevel))
+    long HoldLevel;
+    __declspec(property(get=GetOpenLoop))
+    long OpenLoop;
+    __declspec(property(get=GetAborted))
+    long Aborted;
+    __declspec(property(get=GetVectorUnit))
+    _bstr_t VectorUnit[];
+    __declspec(property(get=GetVectorLabel))
+    _bstr_t VectorLabel[];
+    __declspec(property(get=GetControlUnit))
+    _bstr_t ControlUnit[];
+    __declspec(property(get=GetControlLabel))
+    _bstr_t ControlLabel[];
+    __declspec(property(get=GetChannelUnit))
+    _bstr_t ChannelUnit[];
+    __declspec(property(get=GetChannelLabel))
+    _bstr_t ChannelLabel[];
+    __declspec(property(get=GetReportField))
+    _bstr_t ReportField[];
+    __declspec(property(get=GetVectorLength))
+    long VectorLength[];
+
+    //
+    // Wrapper methods for error-handling
+    //
+
+    HRESULT RunTest (
+        _bstr_t szTestName );
+    HRESULT StartTest ( );
+    HRESULT StopTest ( );
+    HRESULT Status (
+        BSTR * szStopCode,
+        long * StopCodeIndex );
+    HRESULT EditTest (
+        _bstr_t szTestName );
+    HRESULT AbortEdit ( );
+    HRESULT SaveData (
+        _bstr_t szDataFile );
+    HRESULT Minimize ( );
+    HRESULT Restore ( );
+    HRESULT Maximize ( );
+    HRESULT Activate ( );
+    HRESULT Demand (
+        SAFEARRAY * * arrayOut );
+    HRESULT Control (
+        SAFEARRAY * * arrayOut );
+    HRESULT Channel (
+        SAFEARRAY * * arrayOut );
+    HRESULT Output (
+        SAFEARRAY * * arrayOut );
+    HRESULT Vector (
+        SAFEARRAY * * arrayOut,
+        vvVector Vector );
+    _bstr_t GetVectorUnit (
+        long Vector );
+    _bstr_t GetVectorLabel (
+        long Vector );
+    _bstr_t GetControlUnit (
+        long loop );
+    _bstr_t GetControlLabel (
+        long loop );
+    _bstr_t GetChannelUnit (
+        long Channel );
+    _bstr_t GetChannelLabel (
+        long Channel );
+    _bstr_t GetReportField (
+        _bstr_t sField );
+    long GetVectorLength (
+        vvVector Vector );
+    HRESULT Teds (
+        long Channel,
+        SAFEARRAY * * arrayOut );
+    _bstr_t GetRearInputUnit (
+        long Channel );
+    _bstr_t GetRearInputLabel (
+        long Channel );
+    HRESULT RearInput (
+        SAFEARRAY * * arrayOut );
+    HRESULT SweepUp ( );
+    HRESULT SweepDown ( );
+    HRESULT SweepStepUp ( );
+    HRESULT SweepStepDown ( );
+    HRESULT SweepHold ( );
+    HRESULT SweepResonanceHold ( );
+    float GetDemandMultipler ( );
+    void PutDemandMultipler (
+        float pVal );
+    float GetSweepMultiplier ( );
+    void PutSweepMultiplier (
+        float pVal );
+    long GetRunning ( );
+    long GetStarting ( );
+    long GetChangingLevel ( );
+    HRESULT MenuCommand (
+        long id );
+    HRESULT OpenTest (
+        _bstr_t szTestName );
+    long GetTestType ( );
+    long GetHoldLevel ( );
+    long GetOpenLoop ( );
+    long GetAborted ( );
+
+    //
+    // Raw methods provided by interface
+    //
+
+    virtual HRESULT __stdcall raw_RunTest (
+        BSTR szTestName ) = 0;
+    virtual HRESULT __stdcall raw_StartTest ( ) = 0;
+    virtual HRESULT __stdcall raw_StopTest ( ) = 0;
+    virtual HRESULT __stdcall raw_Status (
+        BSTR * szStopCode,
+        long * StopCodeIndex ) = 0;
+    virtual HRESULT __stdcall raw_EditTest (
+        BSTR szTestName ) = 0;
+    virtual HRESULT __stdcall raw_AbortEdit ( ) = 0;
+    virtual HRESULT __stdcall raw_SaveData (
+        BSTR szDataFile ) = 0;
+    virtual HRESULT __stdcall raw_Minimize ( ) = 0;
+    virtual HRESULT __stdcall raw_Restore ( ) = 0;
+    virtual HRESULT __stdcall raw_Maximize ( ) = 0;
+    virtual HRESULT __stdcall raw_Activate ( ) = 0;
+    virtual HRESULT __stdcall raw_Demand (
+        SAFEARRAY * * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Control (
+        SAFEARRAY * * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Channel (
+        SAFEARRAY * * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Output (
+        SAFEARRAY * * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Vector (
+        SAFEARRAY * * arrayOut,
+        vvVector Vector ) = 0;
+    virtual HRESULT __stdcall get_VectorUnit (
+        long Vector,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_VectorLabel (
+        long Vector,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_ControlUnit (
+        long loop,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_ControlLabel (
+        long loop,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_ChannelUnit (
+        long Channel,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_ChannelLabel (
+        long Channel,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_ReportField (
+        BSTR sField,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_VectorLength (
+        vvVector Vector,
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall raw_Teds (
+        long Channel,
+        SAFEARRAY * * arrayOut ) = 0;
+    virtual HRESULT __stdcall get_RearInputUnit (
+        long Channel,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall get_RearInputLabel (
+        long Channel,
+        BSTR * pVal ) = 0;
+    virtual HRESULT __stdcall raw_RearInput (
+        SAFEARRAY * * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_SweepUp ( ) = 0;
+    virtual HRESULT __stdcall raw_SweepDown ( ) = 0;
+    virtual HRESULT __stdcall raw_SweepStepUp ( ) = 0;
+    virtual HRESULT __stdcall raw_SweepStepDown ( ) = 0;
+    virtual HRESULT __stdcall raw_SweepHold ( ) = 0;
+    virtual HRESULT __stdcall raw_SweepResonanceHold ( ) = 0;
+    virtual HRESULT __stdcall get_DemandMultipler (
+        float * pVal ) = 0;
+    virtual HRESULT __stdcall put_DemandMultipler (
+        float pVal ) = 0;
+    virtual HRESULT __stdcall get_SweepMultiplier (
+        float * pVal ) = 0;
+    virtual HRESULT __stdcall put_SweepMultiplier (
+        float pVal ) = 0;
+    virtual HRESULT __stdcall get_Running (
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall get_Starting (
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall get_ChangingLevel (
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall raw_MenuCommand (
+        long id ) = 0;
+    virtual HRESULT __stdcall raw_OpenTest (
+        BSTR szTestName ) = 0;
+    virtual HRESULT __stdcall get_TestType (
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall get_HoldLevel (
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall get_OpenLoop (
+        long * pVal ) = 0;
+    virtual HRESULT __stdcall get_Aborted (
+        long * pVal ) = 0;
+};
+
+enum __MIDL___MIDL_itf_VibrationVIEW_0000_0001
+{
+    VV_WAVEFORMAXIS = 0,
+    VV_WAVEFORM1 = 1,
+    VV_WAVEFORM2 = 2,
+    VV_WAVEFORM3 = 3,
+    VV_WAVEFORM4 = 4,
+    VV_WAVEFORM5 = 5,
+    VV_WAVEFORM6 = 6,
+    VV_WAVEFORM7 = 7,
+    VV_WAVEFORM8 = 8,
+    VV_WAVEFORM9 = 9,
+    VV_WAVEFORM10 = 10,
+    VV_WAVEFORM11 = 11,
+    VV_WAVEFORM12 = 12,
+    VV_WAVEFORM13 = 13,
+    VV_WAVEFORM14 = 14,
+    VV_WAVEFORM15 = 15,
+    VV_WAVEFORM16 = 16,
+    VV_WAVEFORMDEMAND = 90,
+    VV_WAVEFORMCONTROL = 91,
+    VV_WAVEFORMDEMAND2 = 92,
+    VV_WAVEFORMCONTROL2 = 93,
+    VV_WAVEFORMDEMAND3 = 94,
+    VV_WAVEFORMCONTROL3 = 95,
+    VV_WAVEFORMDEMAND4 = 96,
+    VV_WAVEFORMCONTROL4 = 97,
+    VV_FREQUENCYAXIS = 100,
+    VV_FREQUENCY1 = 101,
+    VV_FREQUENCY2 = 102,
+    VV_FREQUENCY3 = 103,
+    VV_FREQUENCY4 = 104,
+    VV_FREQUENCY5 = 105,
+    VV_FREQUENCY6 = 106,
+    VV_FREQUENCY7 = 107,
+    VV_FREQUENCY8 = 108,
+    VV_FREQUENCY9 = 109,
+    VV_FREQUENCY10 = 110,
+    VV_FREQUENCY11 = 111,
+    VV_FREQUENCY12 = 112,
+    VV_FREQUENCY13 = 113,
+    VV_FREQUENCY14 = 114,
+    VV_FREQUENCY15 = 115,
+    VV_FREQUENCY16 = 116,
+    VV_FREQUENCYDEMAND = 190,
+    VV_FREQUENCYCONTROL = 191,
+    VV_FREQUENCYDEMAND2 = 192,
+    VV_FREQUENCYCONTROL2 = 193,
+    VV_FREQUENCYDEMAND3 = 194,
+    VV_FREQUENCYCONTROL3 = 195,
+    VV_FREQUENCYDEMAND4 = 196,
+    VV_FREQUENCYCONTROL4 = 197,
+    VV_TIMEHISTORYAXIS = 200,
+    VV_REARINPUTHISTORY1 = 301,
+    VV_REARINPUTHISTORY2 = 302,
+    VV_REARINPUTHISTORY3 = 303,
+    VV_REARINPUTHISTORY4 = 304,
+    VV_REARINPUTHISTORY5 = 305,
+    VV_REARINPUTHISTORY6 = 306,
+    VV_REARINPUTHISTORY7 = 307,
+    VV_REARINPUTHISTORY8 = 308,
+    VV_REARINPUTHISTORY9 = 309,
+    VV_REARINPUTHISTORY10 = 310,
+    VV_REARINPUTHISTORY11 = 311,
+    VV_REARINPUTHISTORY12 = 312,
+    VV_REARINPUTHISTORY13 = 313,
+    VV_REARINPUTHISTORY14 = 314,
+    VV_REARINPUTHISTORY15 = 315,
+    VV_REARINPUTHISTORY16 = 316,
+    VV_REARINPUTHISTORY17 = 317,
+    VV_REARINPUTHISTORY18 = 318,
+    VV_REARINPUTHISTORY19 = 319,
+    VV_REARINPUTHISTORY20 = 320,
+    VV_REARINPUTHISTORY21 = 321,
+    VV_REARINPUTHISTORY22 = 322,
+    VV_REARINPUTHISTORY23 = 323,
+    VV_REARINPUTHISTORY24 = 324,
+    VV_REARINPUTHISTORY25 = 325,
+    VV_REARINPUTHISTORY26 = 326,
+    VV_REARINPUTHISTORY27 = 327,
+    VV_REARINPUTHISTORY28 = 328,
+    VV_REARINPUTHISTORY29 = 329,
+    VV_REARINPUTHISTORY30 = 330,
+    VV_REARINPUTHISTORY31 = 331,
+    VV_REARINPUTHISTORY32 = 332
+};
+
+struct __declspec(uuid("b9b60f98-0a6e-4751-97f1-47f6e2443777"))
+IVibrationVIEWControl : IUnknown
+{
+    //
+    // Wrapper methods for error-handling
+    //
+
+    HRESULT RunTest (
+        LPWSTR szTestName );
+    HRESULT StartTest ( );
+    HRESULT StopTest ( );
+    HRESULT Status (
+        long len,
+        short * szStopCode,
+        long * StopCodeIndex );
+    HRESULT EditTest (
+        LPWSTR szTestName );
+    HRESULT AbortEdit ( );
+    HRESULT SaveData (
+        LPWSTR szDataFile );
+    HRESULT Minimize ( );
+    HRESULT Restore ( );
+    HRESULT Maximize ( );
+    HRESULT Activate ( );
+    HRESULT GetErrorString (
+        LPWSTR * szMessage,
+        HRESULT hr );
+
+    //
+    // Raw methods provided by interface
+    //
+
+    virtual HRESULT __stdcall raw_RunTest (
+        LPWSTR szTestName ) = 0;
+    virtual HRESULT __stdcall raw_StartTest ( ) = 0;
+    virtual HRESULT __stdcall raw_StopTest ( ) = 0;
+    virtual HRESULT __stdcall raw_Status (
+        long len,
+        short * szStopCode,
+        long * StopCodeIndex ) = 0;
+    virtual HRESULT __stdcall raw_EditTest (
+        LPWSTR szTestName ) = 0;
+    virtual HRESULT __stdcall raw_AbortEdit ( ) = 0;
+    virtual HRESULT __stdcall raw_SaveData (
+        LPWSTR szDataFile ) = 0;
+    virtual HRESULT __stdcall raw_Minimize ( ) = 0;
+    virtual HRESULT __stdcall raw_Restore ( ) = 0;
+    virtual HRESULT __stdcall raw_Maximize ( ) = 0;
+    virtual HRESULT __stdcall raw_Activate ( ) = 0;
+    virtual HRESULT __stdcall raw_GetErrorString (
+        LPWSTR * szMessage,
+        HRESULT hr ) = 0;
+};
+
+struct __declspec(uuid("b9b60f99-0a6e-4751-97f1-47f6e2443777"))
+IVibrationViewData : IUnknown
+{
+    //
+    // Wrapper methods for error-handling
+    //
+
+    HRESULT Demand (
+        long * sizeArray,
+        float * arrayOut );
+    HRESULT Control (
+        long * sizeArray,
+        float * arrayOut );
+    HRESULT Channel (
+        long * sizeArray,
+        float * arrayOut );
+    HRESULT Output (
+        long * sizeArray,
+        float * arrayOut );
+    HRESULT Vector (
+        long * sizeArray,
+        float * arrayOut,
+        long Vector );
+    HRESULT VectorUnit (
+        LPWSTR * szUnit,
+        long Vector );
+    HRESULT VectorLabel (
+        LPWSTR * szLabel,
+        long Vector );
+    HRESULT ControlUnit (
+        LPWSTR * szControlUnit,
+        long loop );
+    HRESULT ControlLabel (
+        LPWSTR * szControlLabel,
+        long loop );
+    HRESULT ChannelUnit (
+        LPWSTR * szChannelUnit,
+        long Channel );
+    HRESULT ChannelLabel (
+        LPWSTR * szChannelLabel,
+        long Channel );
+    HRESULT AccelUnit (
+        LPWSTR * szAccelUnit,
+        float * convert );
+    HRESULT VelUnit (
+        LPWSTR * szVelUnit,
+        float * convert );
+    HRESULT DispUnit (
+        LPWSTR * szDispUnit,
+        float * convert );
+    HRESULT GetErrorString (
+        LPWSTR * szMessage,
+        HRESULT hr );
+
+    //
+    // Raw methods provided by interface
+    //
+
+    virtual HRESULT __stdcall raw_Demand (
+        long * sizeArray,
+        float * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Control (
+        long * sizeArray,
+        float * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Channel (
+        long * sizeArray,
+        float * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Output (
+        long * sizeArray,
+        float * arrayOut ) = 0;
+    virtual HRESULT __stdcall raw_Vector (
+        long * sizeArray,
+        float * arrayOut,
+        long Vector ) = 0;
+    virtual HRESULT __stdcall raw_VectorUnit (
+        LPWSTR * szUnit,
+        long Vector ) = 0;
+    virtual HRESULT __stdcall raw_VectorLabel (
+        LPWSTR * szLabel,
+        long Vector ) = 0;
+    virtual HRESULT __stdcall raw_ControlUnit (
+        LPWSTR * szControlUnit,
+        long loop ) = 0;
+    virtual HRESULT __stdcall raw_ControlLabel (
+        LPWSTR * szControlLabel,
+        long loop ) = 0;
+    virtual HRESULT __stdcall raw_ChannelUnit (
+        LPWSTR * szChannelUnit,
+        long Channel ) = 0;
+    virtual HRESULT __stdcall raw_ChannelLabel (
+        LPWSTR * szChannelLabel,
+        long Channel ) = 0;
+    virtual HRESULT __stdcall raw_AccelUnit (
+        LPWSTR * szAccelUnit,
+        float * convert ) = 0;
+    virtual HRESULT __stdcall raw_VelUnit (
+        LPWSTR * szVelUnit,
+        float * convert ) = 0;
+    virtual HRESULT __stdcall raw_DispUnit (
+        LPWSTR * szDispUnit,
+        float * convert ) = 0;
+    virtual HRESULT __stdcall raw_GetErrorString (
+        LPWSTR * szMessage,
+        HRESULT hr ) = 0;
+};
+
+//
+// Wrapper method implementations
+//
+
+#include "VibrationVIEW.tli"
+
+} // namespace VibrationVIEWLib
+
+#pragma pack(pop)

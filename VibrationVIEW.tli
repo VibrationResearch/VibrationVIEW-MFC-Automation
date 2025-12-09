@@ -1,0 +1,481 @@
+// Created by Microsoft (R) C/C++ Compiler Version 12.00.8168.0 (1417cae1).
+//
+// VibrationVIEW.tli
+//
+// Wrapper implementations for Win32 type library VibrationVIEW.tlb
+// compiler-generated file created 11/25/09 at 14:31:54 - DO NOT EDIT!
+
+#pragma once
+
+//
+// interface IVibrationVIEW wrapper method implementations
+//
+
+inline HRESULT IVibrationVIEW::RunTest ( _bstr_t szTestName ) {
+    HRESULT _hr = raw_RunTest(szTestName);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::StartTest ( ) {
+    HRESULT _hr = raw_StartTest();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::StopTest ( ) {
+    HRESULT _hr = raw_StopTest();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Status ( BSTR * szStopCode, long * StopCodeIndex ) {
+    HRESULT _hr = raw_Status(szStopCode, StopCodeIndex);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::EditTest ( _bstr_t szTestName ) {
+    HRESULT _hr = raw_EditTest(szTestName);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::AbortEdit ( ) {
+    HRESULT _hr = raw_AbortEdit();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SaveData ( _bstr_t szDataFile ) {
+    HRESULT _hr = raw_SaveData(szDataFile);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Minimize ( ) {
+    HRESULT _hr = raw_Minimize();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Restore ( ) {
+    HRESULT _hr = raw_Restore();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Maximize ( ) {
+    HRESULT _hr = raw_Maximize();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Activate ( ) {
+    HRESULT _hr = raw_Activate();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Demand ( SAFEARRAY * * arrayOut ) {
+    HRESULT _hr = raw_Demand(arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Control ( SAFEARRAY * * arrayOut ) {
+    HRESULT _hr = raw_Control(arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Channel ( SAFEARRAY * * arrayOut ) {
+    HRESULT _hr = raw_Channel(arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Output ( SAFEARRAY * * arrayOut ) {
+    HRESULT _hr = raw_Output(arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::Vector ( SAFEARRAY * * arrayOut, vvVector Vector ) {
+    HRESULT _hr = raw_Vector(arrayOut, Vector);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline _bstr_t IVibrationVIEW::GetVectorUnit ( long Vector ) {
+    BSTR _result;
+    HRESULT _hr = get_VectorUnit(Vector, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetVectorLabel ( long Vector ) {
+    BSTR _result;
+    HRESULT _hr = get_VectorLabel(Vector, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetControlUnit ( long loop ) {
+    BSTR _result;
+    HRESULT _hr = get_ControlUnit(loop, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetControlLabel ( long loop ) {
+    BSTR _result;
+    HRESULT _hr = get_ControlLabel(loop, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetChannelUnit ( long Channel ) {
+    BSTR _result;
+    HRESULT _hr = get_ChannelUnit(Channel, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetChannelLabel ( long Channel ) {
+    BSTR _result;
+    HRESULT _hr = get_ChannelLabel(Channel, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetReportField ( _bstr_t sField ) {
+    BSTR _result;
+    HRESULT _hr = get_ReportField(sField, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline long IVibrationVIEW::GetVectorLength ( vvVector Vector ) {
+    long _result;
+    HRESULT _hr = get_VectorLength(Vector, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline HRESULT IVibrationVIEW::Teds ( long Channel, SAFEARRAY * * arrayOut ) {
+    HRESULT _hr = raw_Teds(Channel, arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline _bstr_t IVibrationVIEW::GetRearInputUnit ( long Channel ) {
+    BSTR _result;
+    HRESULT _hr = get_RearInputUnit(Channel, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline _bstr_t IVibrationVIEW::GetRearInputLabel ( long Channel ) {
+    BSTR _result;
+    HRESULT _hr = get_RearInputLabel(Channel, &_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _bstr_t(_result, false);
+}
+
+inline HRESULT IVibrationVIEW::RearInput ( SAFEARRAY * * arrayOut ) {
+    HRESULT _hr = raw_RearInput(arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SweepUp ( ) {
+    HRESULT _hr = raw_SweepUp();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SweepDown ( ) {
+    HRESULT _hr = raw_SweepDown();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SweepStepUp ( ) {
+    HRESULT _hr = raw_SweepStepUp();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SweepStepDown ( ) {
+    HRESULT _hr = raw_SweepStepDown();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SweepHold ( ) {
+    HRESULT _hr = raw_SweepHold();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::SweepResonanceHold ( ) {
+    HRESULT _hr = raw_SweepResonanceHold();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline float IVibrationVIEW::GetDemandMultipler ( ) {
+    float _result;
+    HRESULT _hr = get_DemandMultipler(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline void IVibrationVIEW::PutDemandMultipler ( float pVal ) {
+    HRESULT _hr = put_DemandMultipler(pVal);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+}
+
+inline float IVibrationVIEW::GetSweepMultiplier ( ) {
+    float _result;
+    HRESULT _hr = get_SweepMultiplier(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline void IVibrationVIEW::PutSweepMultiplier ( float pVal ) {
+    HRESULT _hr = put_SweepMultiplier(pVal);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+}
+
+inline long IVibrationVIEW::GetRunning ( ) {
+    long _result;
+    HRESULT _hr = get_Running(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline long IVibrationVIEW::GetStarting ( ) {
+    long _result;
+    HRESULT _hr = get_Starting(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline long IVibrationVIEW::GetChangingLevel ( ) {
+    long _result;
+    HRESULT _hr = get_ChangingLevel(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline HRESULT IVibrationVIEW::MenuCommand ( long id ) {
+    HRESULT _hr = raw_MenuCommand(id);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEW::OpenTest ( _bstr_t szTestName ) {
+    HRESULT _hr = raw_OpenTest(szTestName);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline long IVibrationVIEW::GetTestType ( ) {
+    long _result;
+    HRESULT _hr = get_TestType(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline long IVibrationVIEW::GetHoldLevel ( ) {
+    long _result;
+    HRESULT _hr = get_HoldLevel(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline long IVibrationVIEW::GetOpenLoop ( ) {
+    long _result;
+    HRESULT _hr = get_OpenLoop(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+inline long IVibrationVIEW::GetAborted ( ) {
+    long _result;
+    HRESULT _hr = get_Aborted(&_result);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _result;
+}
+
+//
+// interface IVibrationVIEWControl wrapper method implementations
+//
+
+inline HRESULT IVibrationVIEWControl::RunTest ( LPWSTR szTestName ) {
+    HRESULT _hr = raw_RunTest(szTestName);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::StartTest ( ) {
+    HRESULT _hr = raw_StartTest();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::StopTest ( ) {
+    HRESULT _hr = raw_StopTest();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::Status ( long len, short * szStopCode, long * StopCodeIndex ) {
+    HRESULT _hr = raw_Status(len, szStopCode, StopCodeIndex);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::EditTest ( LPWSTR szTestName ) {
+    HRESULT _hr = raw_EditTest(szTestName);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::AbortEdit ( ) {
+    HRESULT _hr = raw_AbortEdit();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::SaveData ( LPWSTR szDataFile ) {
+    HRESULT _hr = raw_SaveData(szDataFile);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::Minimize ( ) {
+    HRESULT _hr = raw_Minimize();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::Restore ( ) {
+    HRESULT _hr = raw_Restore();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::Maximize ( ) {
+    HRESULT _hr = raw_Maximize();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::Activate ( ) {
+    HRESULT _hr = raw_Activate();
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationVIEWControl::GetErrorString ( LPWSTR * szMessage, HRESULT hr ) {
+    HRESULT _hr = raw_GetErrorString(szMessage, hr);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+//
+// interface IVibrationViewData wrapper method implementations
+//
+
+inline HRESULT IVibrationViewData::Demand ( long * sizeArray, float * arrayOut ) {
+    HRESULT _hr = raw_Demand(sizeArray, arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::Control ( long * sizeArray, float * arrayOut ) {
+    HRESULT _hr = raw_Control(sizeArray, arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::Channel ( long * sizeArray, float * arrayOut ) {
+    HRESULT _hr = raw_Channel(sizeArray, arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::Output ( long * sizeArray, float * arrayOut ) {
+    HRESULT _hr = raw_Output(sizeArray, arrayOut);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::Vector ( long * sizeArray, float * arrayOut, long Vector ) {
+    HRESULT _hr = raw_Vector(sizeArray, arrayOut, Vector);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::VectorUnit ( LPWSTR * szUnit, long Vector ) {
+    HRESULT _hr = raw_VectorUnit(szUnit, Vector);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::VectorLabel ( LPWSTR * szLabel, long Vector ) {
+    HRESULT _hr = raw_VectorLabel(szLabel, Vector);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::ControlUnit ( LPWSTR * szControlUnit, long loop ) {
+    HRESULT _hr = raw_ControlUnit(szControlUnit, loop);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::ControlLabel ( LPWSTR * szControlLabel, long loop ) {
+    HRESULT _hr = raw_ControlLabel(szControlLabel, loop);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::ChannelUnit ( LPWSTR * szChannelUnit, long Channel ) {
+    HRESULT _hr = raw_ChannelUnit(szChannelUnit, Channel);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::ChannelLabel ( LPWSTR * szChannelLabel, long Channel ) {
+    HRESULT _hr = raw_ChannelLabel(szChannelLabel, Channel);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::AccelUnit ( LPWSTR * szAccelUnit, float * convert ) {
+    HRESULT _hr = raw_AccelUnit(szAccelUnit, convert);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::VelUnit ( LPWSTR * szVelUnit, float * convert ) {
+    HRESULT _hr = raw_VelUnit(szVelUnit, convert);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::DispUnit ( LPWSTR * szDispUnit, float * convert ) {
+    HRESULT _hr = raw_DispUnit(szDispUnit, convert);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}
+
+inline HRESULT IVibrationViewData::GetErrorString ( LPWSTR * szMessage, HRESULT hr ) {
+    HRESULT _hr = raw_GetErrorString(szMessage, hr);
+    if (FAILED(_hr)) _com_issue_errorex(_hr, this, __uuidof(this));
+    return _hr;
+}

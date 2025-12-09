@@ -1,0 +1,19 @@
+
+	// MFC Example.idl : IDL source for MFC Example.exe
+//
+// This file will be processed by the MIDL tool to
+// produce the type library (MFC Example.tlb) and marshalling code.
+import "oaidl.idl";
+import "ocidl.idl";
+[
+	uuid(FEC21A2A-80BC-49A7-A389-47F832304F7C),
+	version(1.0),
+	helpstring("MFC Example 1.0 Type Library")
+]
+library MFCExampleLib
+{
+	importlib("stdole32.tlb");
+	importlib("stdole2.tlb");
+};
+
+	

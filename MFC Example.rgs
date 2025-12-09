@@ -1,0 +1,11 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		{335D241E-BF5B-4D58-A84D-669A6F28BFD2} = s 'MFC Example'
+		'MFC Example.EXE'
+		{
+			val AppID = s {335D241E-BF5B-4D58-A84D-669A6F28BFD2}
+		}
+	}
+}
